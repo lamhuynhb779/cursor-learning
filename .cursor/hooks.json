@@ -14,7 +14,7 @@
     ],
     "stop": [
       {
-        "command": ".cursor/hooks/auto-followup-on-cancel.sh",
+        "command": ".cursor/hooks/auto-followup-on-keywords.sh",
         "loop_limit": 1
       }
     ]

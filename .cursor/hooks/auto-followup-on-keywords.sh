@@ -10,7 +10,7 @@ if [[ -f "$last_text_file" ]]; then
   last_text="$(cat "$last_text_file")"
 fi
 
-has_cancel="$(
+has_trigger="$(
   printf '%s' "$input" | python3 -c '
 import json
 import sys
@@ -33,26 +33,42 @@ except Exception:
     text = raw
 
 lower = text.lower()
-print("1" if ("cancel" in lower or "cancle" in lower) else "0")
+keywords = [
+    "tiếp tục",
+    "tiếp vòng",
+    "tiếp",
+    "tiep tuc",
+    "tiep vong",
+    "tiep",
+]
+print("1" if any(k in lower for k in keywords) else "0")
 '
 )"
 
-has_cancel_from_last="$(
+has_trigger_from_last="$(
   printf '%s' "$last_text" | python3 -c '
 import sys
 lower = sys.stdin.read().lower()
-print("1" if ("cancel" in lower or "cancle" in lower) else "0")
+keywords = [
+    "tiếp tục",
+    "tiếp vòng",
+    "tiếp",
+    "tiep tuc",
+    "tiep vong",
+    "tiep",
+]
+print("1" if any(k in lower for k in keywords) else "0")
 '
 )"
 
 {
   printf -- '--- %s ---\n' "$(date -Is)"
-  printf 'has_cancel=%s\n' "$has_cancel"
-  printf 'has_cancel_from_last=%s\n' "$has_cancel_from_last"
+  printf 'has_trigger=%s\n' "$has_trigger"
+  printf 'has_trigger_from_last=%s\n' "$has_trigger_from_last"
   printf '%s\n' "$input"
 } >> "$debug_log"
 
-if [[ "$has_cancel" == "1" || "$has_cancel_from_last" == "1" ]]; then
+if [[ "$has_trigger" == "1" || "$has_trigger_from_last" == "1" ]]; then
   printf '%s\n' '{"followup_message":"xin chào"}'
   exit 0
 fi
