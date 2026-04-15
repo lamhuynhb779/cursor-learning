@@ -14,3 +14,35 @@ has_cancel_from_last=0
 has_cancel=0
 has_cancel_from_last=0
 {"conversation_id":"2fe45e95-da5a-464b-9ddd-10713acaab2e","generation_id":"5e3338cb-fc7a-434f-854b-27cfdb4e43c0","model":"default","status":"completed","loop_count":0,"hook_event_name":"stop","cursor_version":"2.6.22","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/2fe45e95-da5a-464b-9ddd-10713acaab2e/2fe45e95-da5a-464b-9ddd-10713acaab2e.jsonl"}
+--- 2026-04-15T23:09:34+07:00 ---
+has_cancel=0
+has_cancel_from_last=1
+{"conversation_id":"2fe45e95-da5a-464b-9ddd-10713acaab2e","generation_id":"2f280651-af81-436c-80dd-590f8a6fe043","model":"default","status":"completed","loop_count":0,"hook_event_name":"stop","cursor_version":"2.6.22","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/2fe45e95-da5a-464b-9ddd-10713acaab2e/2fe45e95-da5a-464b-9ddd-10713acaab2e.jsonl"}
+--- 2026-04-15T23:12:01+07:00 ---
+has_trigger=1
+has_trigger_from_last=0
+{"text":"moi ban tiep tuc"}
+--- 2026-04-15T23:12:01+07:00 ---
+has_trigger=1
+has_trigger_from_last=0
+{"text":"moi ban tiếp vòng"}
+--- 2026-04-15T23:12:01+07:00 ---
+has_trigger=0
+has_trigger_from_last=0
+{"text":"dung lai"}
+--- 2026-04-15T23:12:11+07:00 ---
+has_trigger=0
+has_trigger_from_last=1
+{"conversation_id":"2fe45e95-da5a-464b-9ddd-10713acaab2e","generation_id":"a9d74b97-39f2-4080-b2fd-847c87e4cede","model":"default","status":"completed","loop_count":0,"hook_event_name":"stop","cursor_version":"2.6.22","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/2fe45e95-da5a-464b-9ddd-10713acaab2e/2fe45e95-da5a-464b-9ddd-10713acaab2e.jsonl"}
+--- 2026-04-15T23:13:42+07:00 ---
+has_trigger=1
+has_trigger_from_last=0
+{"text":"tiep tuc"}
+--- 2026-04-15T23:13:51+07:00 ---
+has_trigger=0
+has_trigger_from_last=1
+{"conversation_id":"2fe45e95-da5a-464b-9ddd-10713acaab2e","generation_id":"2dbf9b49-f69b-4b2e-805a-4848015234ae","model":"default","status":"completed","loop_count":0,"hook_event_name":"stop","cursor_version":"2.6.22","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/2fe45e95-da5a-464b-9ddd-10713acaab2e/2fe45e95-da5a-464b-9ddd-10713acaab2e.jsonl"}
+--- 2026-04-15T23:28:43+07:00 ---
+has_trigger=0
+has_trigger_from_last=1
+{"conversation_id":"2fe45e95-da5a-464b-9ddd-10713acaab2e","generation_id":"de8199ff-4075-4aba-a8db-10d2e9413147","model":"default","status":"completed","loop_count":0,"hook_event_name":"stop","cursor_version":"2.6.22","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/2fe45e95-da5a-464b-9ddd-10713acaab2e/2fe45e95-da5a-464b-9ddd-10713acaab2e.jsonl"}
