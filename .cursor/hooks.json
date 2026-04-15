@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": ".cursor/hooks/simple-continue-action.sh",
+        "matcher": "UserPromptSubmit"
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": ".cursor/hooks/log-agent-response.sh"
+      }
+    ],
+    "stop": [
+      {
+        "command": ".cursor/hooks/auto-followup-on-cancel.sh",
+        "loop_limit": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+Lỗi này nghĩa là Git không tìm thấy nhánh `master` ở local để push:
+
+- `src refspec master does not match any` = local không có nhánh `master` (hoặc chưa có commit nào).
+- Vì vậy push lên remote thất bại.
+
+Cách xử lý nhanh:
+
+```bash
+git branch
+```
+
+- Nếu bạn đang ở `main` thì push đúng nhánh:
+
+```bash
+git push -u origin main
+```
+
+- Nếu repo chưa có commit đầu tiên, cần commit trước rồi mới push:
+
+```bash
+git add .
+git commit -m "init"
+git push -u origin main
+```
+
+- Nếu bạn thật sự muốn dùng tên nhánh `master`, đổi tên nhánh hiện tại:
+
+```bash
+git branch -M master
+git push -u origin master
+```
+
+Nếu muốn, mình có thể kiểm tra giúp luôn branch hiện tại trong terminal và đưa đúng 1 lệnh push chuẩn cho repo của bạn.
