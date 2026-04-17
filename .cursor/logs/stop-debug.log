@@ -46,3 +46,31 @@ has_trigger_from_last=1
 has_trigger=0
 has_trigger_from_last=1
 {"conversation_id":"2fe45e95-da5a-464b-9ddd-10713acaab2e","generation_id":"de8199ff-4075-4aba-a8db-10d2e9413147","model":"default","status":"completed","loop_count":0,"hook_event_name":"stop","cursor_version":"2.6.22","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/2fe45e95-da5a-464b-9ddd-10713acaab2e/2fe45e95-da5a-464b-9ddd-10713acaab2e.jsonl"}
+--- 2026-04-17T21:43:08+07:00 ---
+has_trigger=0
+has_trigger_from_last=0
+{"conversation_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","generation_id":"a87fa09f-8b05-4f1d-8946-98bd7e746851","model":"claude-opus-4-7","status":"completed","loop_count":0,"input_tokens":141081,"output_tokens":1613,"cache_read_tokens":103200,"cache_write_tokens":37872,"session_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","hook_event_name":"stop","cursor_version":"3.1.15","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/db603bf4-2ed2-4e94-9625-18118c3b42e5/db603bf4-2ed2-4e94-9625-18118c3b42e5.jsonl"}
+--- 2026-04-17T21:45:27+07:00 ---
+has_trigger=0
+has_trigger_from_last=0
+{"conversation_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","generation_id":"38b2ebfc-9036-4153-951b-53284b002a07","model":"default","status":"completed","loop_count":0,"input_tokens":45809,"output_tokens":227,"cache_read_tokens":34304,"cache_write_tokens":0,"session_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","hook_event_name":"stop","cursor_version":"3.1.15","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/db603bf4-2ed2-4e94-9625-18118c3b42e5/db603bf4-2ed2-4e94-9625-18118c3b42e5.jsonl"}
+--- 2026-04-17T21:47:55+07:00 ---
+has_trigger=0
+has_trigger_from_last=1
+{"conversation_id":"cc847f06-47d0-4f1c-a3f4-4438944ecbba","generation_id":"15fade33-7dd4-41dd-944f-94bb874bd1b8","model":"claude-opus-4-7","status":"completed","loop_count":0,"input_tokens":221143,"output_tokens":2403,"cache_read_tokens":215946,"cache_write_tokens":5185,"session_id":"cc847f06-47d0-4f1c-a3f4-4438944ecbba","hook_event_name":"stop","cursor_version":"3.1.15","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/cc847f06-47d0-4f1c-a3f4-4438944ecbba/cc847f06-47d0-4f1c-a3f4-4438944ecbba.jsonl"}
+--- 2026-04-17T21:48:03+07:00 ---
+has_trigger=0
+has_trigger_from_last=1
+{"conversation_id":"cc847f06-47d0-4f1c-a3f4-4438944ecbba","generation_id":"3856fcac-9e07-48a9-a910-27e33c92507b","model":"default","status":"completed","loop_count":0,"input_tokens":19846,"output_tokens":25,"cache_read_tokens":15872,"cache_write_tokens":0,"session_id":"cc847f06-47d0-4f1c-a3f4-4438944ecbba","hook_event_name":"stop","cursor_version":"3.1.15","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/cc847f06-47d0-4f1c-a3f4-4438944ecbba/cc847f06-47d0-4f1c-a3f4-4438944ecbba.jsonl"}
+--- 2026-04-17T21:59:33+07:00 ---
+has_trigger=0
+has_trigger_from_last=0
+{"conversation_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","generation_id":"98ea796b-7a1f-4f5f-ae4e-303a7a141009","model":"default","status":"completed","loop_count":0,"input_tokens":149845,"output_tokens":5796,"cache_read_tokens":143232,"cache_write_tokens":0,"session_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","hook_event_name":"stop","cursor_version":"3.1.15","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/db603bf4-2ed2-4e94-9625-18118c3b42e5/db603bf4-2ed2-4e94-9625-18118c3b42e5.jsonl"}
+--- 2026-04-17T22:06:16+07:00 ---
+has_trigger=0
+has_trigger_from_last=0
+{"conversation_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","generation_id":"98b91c4a-9b1a-4d51-960c-9aa6fc5a940d","model":"default","status":"completed","loop_count":0,"input_tokens":520600,"output_tokens":6494,"cache_read_tokens":487296,"cache_write_tokens":0,"session_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","hook_event_name":"stop","cursor_version":"3.1.15","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/db603bf4-2ed2-4e94-9625-18118c3b42e5/db603bf4-2ed2-4e94-9625-18118c3b42e5.jsonl"}
+--- 2026-04-17T22:17:08+07:00 ---
+has_trigger=0
+has_trigger_from_last=1
+{"conversation_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","generation_id":"3ae11cf2-1f31-4f99-a26c-1e540d5b40ce","model":"default","status":"completed","loop_count":0,"input_tokens":96484,"output_tokens":309,"cache_read_tokens":64640,"cache_write_tokens":0,"session_id":"db603bf4-2ed2-4e94-9625-18118c3b42e5","hook_event_name":"stop","cursor_version":"3.1.15","workspace_roots":["/media/user/workspace2/my-projects/demo-cursor"],"user_email":"cursor11@gotit.vn","transcript_path":"/home/user/.cursor/projects/media-user-workspace2-my-projects-demo-cursor/agent-transcripts/db603bf4-2ed2-4e94-9625-18118c3b42e5/db603bf4-2ed2-4e94-9625-18118c3b42e5.jsonl"}
